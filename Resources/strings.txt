@@ -1,0 +1,2480 @@
+@en
+Overview
+History
+Settings
+Search
+{n} apps found. Choose one on the left.
+Full Disk Access is on
+Full Disk Access is required to find all files.
+Grant Full Disk Access
+If AllUninstaller isn't listed, press + or drag in the icon shown in Finder, then reopen the app.
+Refresh list
+Checking…
+Checked at {t}: {n} apps
+Apps
+Version {v}
+Searching for files…
+Clear Cache
+Delete Data
+Uninstall
+Are you sure you want to clear this app's cache?
+Are you sure you want to delete this app's data? You will lose settings, logins and everything saved inside it.
+Are you sure you want to remove this app, its data and all related files?
+Cancel
+Yes
+{n} items, {s}.
+They will be moved to the Trash.
+They will be permanently deleted and cannot be recovered.
+Application
+Cache
+Data
+Component
+The app
+Contains the app identifier
+Launches a program inside the app
+Same name as the app: check it
+Folder that may be shared with other apps
+Contains documents: check before selecting
+{a} is open. Quit it and try again.
+The app could not be removed, so nothing else was touched. Check Full Disk Access.
+Moved to the Trash: {n} items.
+Permanently deleted: {n} items.
+Not removed:
+{a} was moved to the Trash
+To delete it permanently, empty the Trash.
+OK
+Don't show this message again
+Nothing in history yet.
+permanent
+Appearance
+Theme
+Follow system
+Light
+Dark
+Uninstallation
+Delete permanently, without using the Trash
+Also applies to cache and data. What you delete this way cannot be recovered.
+Remind me to empty the Trash
+Permissions
+Info
+App info
+Check for updates
+All rights reserved.
+@it
+Panoramica
+Cronologia
+Impostazioni
+Cerca
+{n} app trovate. Scegline una a sinistra.
+Accesso completo al disco attivo
+Per trovare tutti i file serve l'Accesso completo al disco.
+Dai l'Accesso completo al disco
+Se AllUninstaller non è nell'elenco, premi + o trascina l'icona mostrata nel Finder, poi riapri l'app.
+Aggiorna elenco
+Sto verificando…
+Verificato alle {t}: {n} app
+App
+Versione {v}
+Sto cercando i file…
+Svuota Cache
+Cancella Dati
+Disinstalla
+Sei sicuro di voler svuotare la cache di questa app?
+Sei sicuro di voler cancellare i dati di questa app? Perderai impostazioni, accessi e tutto ciò che vi è salvato.
+Sei sicuro di voler rimuovere questa app, i suoi dati e tutti i suoi file relativi?
+Annulla
+Sì
+{n} elementi, {s}.
+Finiranno nel Cestino.
+Saranno eliminati definitivamente e non potrai recuperarli.
+Applicazione
+Cache
+Dati
+Componente
+L'app
+Contiene l'identificativo dell'app
+Avvia un programma che sta dentro l'app
+Ha lo stesso nome dell'app: controlla
+Cartella che può essere condivisa con altre app
+Contiene documenti: controlla prima di selezionarla
+{a} è aperta. Chiudila e riprova.
+Non è stato possibile rimuovere l'app, quindi non è stato toccato altro. Controlla l'Accesso completo al disco.
+Spostati nel Cestino: {n} elementi.
+Eliminati definitivamente: {n} elementi.
+Non rimossi:
+{a} è stata spostata nel Cestino
+Per eliminarla definitivamente devi svuotare il Cestino.
+OK
+Non mostrare più questo messaggio
+Ancora niente in cronologia.
+definitivo
+Aspetto
+Tema
+Segui il sistema
+Chiaro
+Scuro
+Disinstallazione
+Elimina definitivamente, senza passare dal Cestino
+Vale anche per cache e dati. Ciò che elimini così non si può recuperare.
+Ricordami di svuotare il Cestino
+Permessi
+Info
+Info app
+Verifica aggiornamenti
+Tutti i diritti riservati.
+@fr
+Aperçu
+Historique
+Réglages
+Rechercher
+{n} apps trouvées. Choisissez-en une à gauche.
+Accès complet au disque activé
+L'accès complet au disque est nécessaire pour trouver tous les fichiers.
+Autoriser l'accès complet au disque
+Si AllUninstaller n'est pas dans la liste, cliquez sur + ou faites glisser l'icône affichée dans le Finder, puis rouvrez l'app.
+Actualiser la liste
+Vérification…
+Vérifié à {t} : {n} apps
+Apps
+Version {v}
+Recherche des fichiers…
+Vider le cache
+Effacer les données
+Désinstaller
+Voulez-vous vraiment vider le cache de cette app ?
+Voulez-vous vraiment effacer les données de cette app ? Vous perdrez les réglages, les connexions et tout ce qu'elle contient.
+Voulez-vous vraiment supprimer cette app, ses données et tous les fichiers associés ?
+Annuler
+Oui
+{n} éléments, {s}.
+Ils seront placés dans la Corbeille.
+Ils seront supprimés définitivement et irrécupérables.
+Application
+Cache
+Données
+Composant
+L'app
+Contient l'identifiant de l'app
+Lance un programme situé dans l'app
+Même nom que l'app : à vérifier
+Dossier pouvant être partagé avec d'autres apps
+Contient des documents : vérifiez avant de sélectionner
+{a} est ouverte. Quittez-la et réessayez.
+Impossible de supprimer l'app, rien d'autre n'a été touché. Vérifiez l'accès complet au disque.
+Placés dans la Corbeille : {n} éléments.
+Supprimés définitivement : {n} éléments.
+Non supprimés :
+{a} a été placée dans la Corbeille
+Pour la supprimer définitivement, videz la Corbeille.
+OK
+Ne plus afficher ce message
+L'historique est vide.
+définitif
+Apparence
+Thème
+Suivre le système
+Clair
+Sombre
+Désinstallation
+Supprimer définitivement, sans passer par la Corbeille
+S'applique aussi au cache et aux données. Ce qui est supprimé ainsi est irrécupérable.
+Me rappeler de vider la Corbeille
+Autorisations
+Infos
+Infos sur l'app
+Rechercher des mises à jour
+Tous droits réservés.
+@de
+Übersicht
+Verlauf
+Einstellungen
+Suchen
+{n} Apps gefunden. Wähle links eine aus.
+Festplattenvollzugriff ist aktiv
+Zum Finden aller Dateien ist der Festplattenvollzugriff nötig.
+Festplattenvollzugriff erlauben
+Fehlt AllUninstaller in der Liste, klicke auf + oder ziehe das im Finder gezeigte Symbol hinein und öffne die App erneut.
+Liste aktualisieren
+Wird geprüft…
+Geprüft um {t}: {n} Apps
+Apps
+Version {v}
+Dateien werden gesucht…
+Cache leeren
+Daten löschen
+Deinstallieren
+Möchtest du den Cache dieser App wirklich leeren?
+Möchtest du die Daten dieser App wirklich löschen? Einstellungen, Anmeldungen und alles darin Gespeicherte gehen verloren.
+Möchtest du diese App, ihre Daten und alle zugehörigen Dateien wirklich entfernen?
+Abbrechen
+Ja
+{n} Objekte, {s}.
+Sie werden in den Papierkorb gelegt.
+Sie werden endgültig gelöscht und lassen sich nicht wiederherstellen.
+Programm
+Cache
+Daten
+Komponente
+Die App
+Enthält die Kennung der App
+Startet ein Programm innerhalb der App
+Gleicher Name wie die App: bitte prüfen
+Ordner, den evtl. auch andere Apps nutzen
+Enthält Dokumente: vor dem Auswählen prüfen
+{a} ist geöffnet. Beende die App und versuche es erneut.
+Die App konnte nicht entfernt werden, daher wurde nichts weiter verändert. Prüfe den Festplattenvollzugriff.
+In den Papierkorb gelegt: {n} Objekte.
+Endgültig gelöscht: {n} Objekte.
+Nicht entfernt:
+{a} wurde in den Papierkorb gelegt
+Um die App endgültig zu löschen, entleere den Papierkorb.
+OK
+Diese Meldung nicht mehr anzeigen
+Der Verlauf ist noch leer.
+endgültig
+Erscheinungsbild
+Farbschema
+Wie System
+Hell
+Dunkel
+Deinstallation
+Endgültig löschen, ohne Papierkorb
+Gilt auch für Cache und Daten. So Gelöschtes lässt sich nicht wiederherstellen.
+An das Entleeren des Papierkorbs erinnern
+Berechtigungen
+Info
+App-Info
+Nach Updates suchen
+Alle Rechte vorbehalten.
+@es
+Resumen
+Historial
+Ajustes
+Buscar
+{n} apps encontradas. Elige una a la izquierda.
+Acceso total al disco activado
+Se necesita acceso total al disco para encontrar todos los archivos.
+Conceder acceso total al disco
+Si AllUninstaller no aparece, pulsa + o arrastra el icono mostrado en el Finder y vuelve a abrir la app.
+Actualizar lista
+Comprobando…
+Comprobado a las {t}: {n} apps
+Apps
+Versión {v}
+Buscando archivos…
+Vaciar caché
+Borrar datos
+Desinstalar
+¿Seguro que quieres vaciar la caché de esta app?
+¿Seguro que quieres borrar los datos de esta app? Perderás ajustes, sesiones y todo lo guardado en ella.
+¿Seguro que quieres eliminar esta app, sus datos y todos los archivos relacionados?
+Cancelar
+Sí
+{n} elementos, {s}.
+Se moverán a la Papelera.
+Se eliminarán definitivamente y no se podrán recuperar.
+Aplicación
+Caché
+Datos
+Componente
+La app
+Contiene el identificador de la app
+Inicia un programa que está dentro de la app
+Mismo nombre que la app: revísalo
+Carpeta que puede compartirse con otras apps
+Contiene documentos: revisa antes de seleccionar
+{a} está abierta. Ciérrala e inténtalo de nuevo.
+No se pudo eliminar la app, así que no se ha tocado nada más. Revisa el acceso total al disco.
+Movidos a la Papelera: {n} elementos.
+Eliminados definitivamente: {n} elementos.
+No eliminados:
+{a} se ha movido a la Papelera
+Para eliminarla definitivamente, tienes que vaciar la Papelera.
+OK
+No volver a mostrar este mensaje
+Todavía no hay nada en el historial.
+definitivo
+Aspecto
+Tema
+Según el sistema
+Claro
+Oscuro
+Desinstalación
+Eliminar definitivamente, sin usar la Papelera
+También se aplica a la caché y los datos. Lo eliminado así no se puede recuperar.
+Recordarme vaciar la Papelera
+Permisos
+Información
+Información de la app
+Buscar actualizaciones
+Todos los derechos reservados.
+@pt-PT
+Visão geral
+Histórico
+Definições
+Pesquisar
+{n} apps encontradas. Escolha uma à esquerda.
+Acesso total ao disco ativo
+É necessário o acesso total ao disco para encontrar todos os ficheiros.
+Conceder acesso total ao disco
+Se o AllUninstaller não estiver na lista, prima + ou arraste o ícone mostrado no Finder e volte a abrir a app.
+Atualizar lista
+A verificar…
+Verificado às {t}: {n} apps
+Apps
+Versão {v}
+A procurar ficheiros…
+Limpar cache
+Apagar dados
+Desinstalar
+Tem a certeza de que quer limpar a cache desta app?
+Tem a certeza de que quer apagar os dados desta app? Perderá definições, sessões e tudo o que nela está guardado.
+Tem a certeza de que quer remover esta app, os seus dados e todos os ficheiros relacionados?
+Cancelar
+Sim
+{n} itens, {s}.
+Serão movidos para o Lixo.
+Serão apagados definitivamente e não poderão ser recuperados.
+Aplicação
+Cache
+Dados
+Componente
+A app
+Contém o identificador da app
+Inicia um programa que está dentro da app
+Mesmo nome da app: verifique
+Pasta que pode ser partilhada com outras apps
+Contém documentos: verifique antes de selecionar
+{a} está aberta. Feche-a e tente novamente.
+Não foi possível remover a app, por isso nada mais foi alterado. Verifique o acesso total ao disco.
+Movidos para o Lixo: {n} itens.
+Apagados definitivamente: {n} itens.
+Não removidos:
+{a} foi movida para o Lixo
+Para a apagar definitivamente, esvazie o Lixo.
+OK
+Não voltar a mostrar esta mensagem
+Ainda não há nada no histórico.
+definitivo
+Aspeto
+Tema
+Seguir o sistema
+Claro
+Escuro
+Desinstalação
+Apagar definitivamente, sem passar pelo Lixo
+Também se aplica à cache e aos dados. O que apagar assim não pode ser recuperado.
+Lembrar-me de esvaziar o Lixo
+Permissões
+Informações
+Informações da app
+Procurar atualizações
+Todos os direitos reservados.
+@pt-BR
+Visão geral
+Histórico
+Ajustes
+Buscar
+{n} apps encontrados. Escolha um à esquerda.
+Acesso total ao disco ativado
+O acesso total ao disco é necessário para encontrar todos os arquivos.
+Conceder acesso total ao disco
+Se o AllUninstaller não estiver na lista, clique em + ou arraste o ícone mostrado no Finder e reabra o app.
+Atualizar lista
+Verificando…
+Verificado às {t}: {n} apps
+Apps
+Versão {v}
+Procurando arquivos…
+Limpar cache
+Apagar dados
+Desinstalar
+Tem certeza de que deseja limpar o cache deste app?
+Tem certeza de que deseja apagar os dados deste app? Você perderá ajustes, logins e tudo o que está salvo nele.
+Tem certeza de que deseja remover este app, seus dados e todos os arquivos relacionados?
+Cancelar
+Sim
+{n} itens, {s}.
+Serão movidos para o Lixo.
+Serão apagados permanentemente e não poderão ser recuperados.
+Aplicativo
+Cache
+Dados
+Componente
+O app
+Contém o identificador do app
+Inicia um programa que está dentro do app
+Mesmo nome do app: verifique
+Pasta que pode ser compartilhada com outros apps
+Contém documentos: verifique antes de selecionar
+{a} está aberto. Feche-o e tente novamente.
+Não foi possível remover o app, então nada mais foi alterado. Verifique o acesso total ao disco.
+Movidos para o Lixo: {n} itens.
+Apagados permanentemente: {n} itens.
+Não removidos:
+{a} foi movido para o Lixo
+Para apagá-lo permanentemente, esvazie o Lixo.
+OK
+Não mostrar esta mensagem novamente
+Ainda não há nada no histórico.
+permanente
+Aparência
+Tema
+Seguir o sistema
+Claro
+Escuro
+Desinstalação
+Apagar permanentemente, sem passar pelo Lixo
+Vale também para cache e dados. O que for apagado assim não pode ser recuperado.
+Lembrar de esvaziar o Lixo
+Permissões
+Informações
+Informações do app
+Buscar atualizações
+Todos os direitos reservados.
+@ca
+Resum
+Historial
+Configuració
+Cerca
+S'han trobat {n} apps. Tria'n una a l'esquerra.
+Accés total al disc activat
+Cal l'accés total al disc per trobar tots els arxius.
+Concedeix l'accés total al disc
+Si AllUninstaller no surt a la llista, prem + o arrossega-hi la icona que es mostra al Finder i torna a obrir l'app.
+Actualitza la llista
+S'està comprovant…
+Comprovat a les {t}: {n} apps
+Apps
+Versió {v}
+S'estan cercant arxius…
+Buida la memòria cau
+Esborra les dades
+Desinstal·la
+Segur que vols buidar la memòria cau d'aquesta app?
+Segur que vols esborrar les dades d'aquesta app? Perdràs la configuració, les sessions i tot el que hi ha desat.
+Segur que vols eliminar aquesta app, les seves dades i tots els arxius relacionats?
+Cancel·la
+Sí
+{n} ítems, {s}.
+Es mouran a la paperera.
+S'eliminaran definitivament i no es podran recuperar.
+Aplicació
+Memòria cau
+Dades
+Component
+L'app
+Conté l'identificador de l'app
+Obre un programa que és dins de l'app
+Mateix nom que l'app: revisa-ho
+Carpeta que pot estar compartida amb altres apps
+Conté documents: revisa-ho abans de seleccionar
+{a} està oberta. Tanca-la i torna-ho a provar.
+No s'ha pogut eliminar l'app, així que no s'ha tocat res més. Revisa l'accés total al disc.
+Moguts a la paperera: {n} ítems.
+Eliminats definitivament: {n} ítems.
+No eliminats:
+{a} s'ha mogut a la paperera
+Per eliminar-la definitivament, buida la paperera.
+D'acord
+No tornis a mostrar aquest missatge
+Encara no hi ha res a l'historial.
+definitiu
+Aparença
+Tema
+Segons el sistema
+Clar
+Fosc
+Desinstal·lació
+Elimina definitivament, sense passar per la paperera
+També s'aplica a la memòria cau i les dades. El que eliminis així no es pot recuperar.
+Recorda'm que buidi la paperera
+Permisos
+Informació
+Informació de l'app
+Cerca actualitzacions
+Tots els drets reservats.
+@nl
+Overzicht
+Geschiedenis
+Instellingen
+Zoek
+{n} apps gevonden. Kies er links een.
+Volledige schijftoegang staat aan
+Volledige schijftoegang is nodig om alle bestanden te vinden.
+Geef volledige schijftoegang
+Staat AllUninstaller niet in de lijst, klik op + of sleep het in de Finder getoonde symbool erin en open de app opnieuw.
+Vernieuw lijst
+Controleren…
+Gecontroleerd om {t}: {n} apps
+Apps
+Versie {v}
+Bestanden zoeken…
+Wis cache
+Wis gegevens
+Verwijder app
+Weet je zeker dat je de cache van deze app wilt wissen?
+Weet je zeker dat je de gegevens van deze app wilt wissen? Je verliest instellingen, aanmeldingen en alles wat erin is bewaard.
+Weet je zeker dat je deze app, de gegevens en alle bijbehorende bestanden wilt verwijderen?
+Annuleer
+Ja
+{n} onderdelen, {s}.
+Ze worden naar de prullenmand verplaatst.
+Ze worden definitief verwijderd en kunnen niet worden hersteld.
+Programma
+Cache
+Gegevens
+Component
+De app
+Bevat de ID van de app
+Start een programma binnen de app
+Zelfde naam als de app: controleer
+Map die met andere apps gedeeld kan zijn
+Bevat documenten: controleer vóór selectie
+{a} is geopend. Stop de app en probeer opnieuw.
+De app kon niet worden verwijderd, dus er is verder niets aangepast. Controleer de volledige schijftoegang.
+Naar prullenmand verplaatst: {n} onderdelen.
+Definitief verwijderd: {n} onderdelen.
+Niet verwijderd:
+{a} is naar de prullenmand verplaatst
+Leeg de prullenmand om de app definitief te verwijderen.
+OK
+Toon dit bericht niet meer
+Nog niets in de geschiedenis.
+definitief
+Weergave
+Thema
+Volg systeem
+Licht
+Donker
+Verwijderen van apps
+Verwijder definitief, zonder prullenmand
+Geldt ook voor cache en gegevens. Wat je zo verwijdert, kun je niet herstellen.
+Herinner me eraan de prullenmand te legen
+Toegangsrechten
+Info
+App-info
+Zoek naar updates
+Alle rechten voorbehouden.
+@da
+Oversigt
+Historik
+Indstillinger
+Søg
+{n} apps fundet. Vælg en til venstre.
+Fuld diskadgang er slået til
+Fuld diskadgang kræves for at finde alle filer.
+Giv fuld diskadgang
+Hvis AllUninstaller ikke er på listen, så tryk på + eller træk symbolet fra Finder derind, og åbn appen igen.
+Opdater liste
+Kontrollerer…
+Kontrolleret kl. {t}: {n} apps
+Apps
+Version {v}
+Søger efter filer…
+Ryd cache
+Slet data
+Afinstaller
+Vil du virkelig rydde denne apps cache?
+Vil du virkelig slette denne apps data? Du mister indstillinger, logins og alt, der er gemt i den.
+Vil du virkelig fjerne denne app, dens data og alle tilhørende filer?
+Annuller
+Ja
+{n} emner, {s}.
+De flyttes til papirkurven.
+De slettes permanent og kan ikke gendannes.
+Program
+Cache
+Data
+Komponent
+Appen
+Indeholder appens id
+Starter et program inde i appen
+Samme navn som appen: tjek den
+Mappe, der kan deles med andre apps
+Indeholder dokumenter: tjek før valg
+{a} er åben. Slut den, og prøv igen.
+Appen kunne ikke fjernes, så intet andet er ændret. Tjek fuld diskadgang.
+Flyttet til papirkurven: {n} emner.
+Slettet permanent: {n} emner.
+Ikke fjernet:
+{a} blev flyttet til papirkurven
+Tøm papirkurven for at slette den permanent.
+OK
+Vis ikke denne besked igen
+Der er endnu intet i historikken.
+permanent
+Udseende
+Tema
+Følg systemet
+Lyst
+Mørkt
+Afinstallation
+Slet permanent uden om papirkurven
+Gælder også cache og data. Det, du sletter sådan, kan ikke gendannes.
+Påmind mig om at tømme papirkurven
+Tilladelser
+Info
+Appinfo
+Søg efter opdateringer
+Alle rettigheder forbeholdes.
+@sv
+Översikt
+Historik
+Inställningar
+Sök
+{n} appar hittades. Välj en till vänster.
+Full skivåtkomst är på
+Full skivåtkomst krävs för att hitta alla filer.
+Ge full skivåtkomst
+Om AllUninstaller saknas i listan, klicka på + eller dra in symbolen som visas i Finder och öppna appen igen.
+Uppdatera listan
+Kontrollerar…
+Kontrollerat {t}: {n} appar
+Appar
+Version {v}
+Söker efter filer…
+Töm cache
+Radera data
+Avinstallera
+Vill du verkligen tömma appens cache?
+Vill du verkligen radera appens data? Du förlorar inställningar, inloggningar och allt som sparats i den.
+Vill du verkligen ta bort appen, dess data och alla tillhörande filer?
+Avbryt
+Ja
+{n} objekt, {s}.
+De flyttas till papperskorgen.
+De raderas permanent och kan inte återställas.
+Program
+Cache
+Data
+Komponent
+Appen
+Innehåller appens id
+Startar ett program inuti appen
+Samma namn som appen: kontrollera
+Mapp som kan delas med andra appar
+Innehåller dokument: kontrollera före val
+{a} är öppen. Avsluta den och försök igen.
+Appen kunde inte tas bort, så inget annat har ändrats. Kontrollera full skivåtkomst.
+Flyttade till papperskorgen: {n} objekt.
+Permanent raderade: {n} objekt.
+Inte borttagna:
+{a} flyttades till papperskorgen
+Töm papperskorgen för att radera den permanent.
+OK
+Visa inte det här meddelandet igen
+Historiken är tom.
+permanent
+Utseende
+Tema
+Följ systemet
+Ljust
+Mörkt
+Avinstallation
+Radera permanent utan papperskorgen
+Gäller även cache och data. Det du raderar så kan inte återställas.
+Påminn mig att tömma papperskorgen
+Behörigheter
+Info
+Appinfo
+Sök efter uppdateringar
+Med ensamrätt.
+@nb
+Oversikt
+Logg
+Innstillinger
+Søk
+Fant {n} apper. Velg en til venstre.
+Full disktilgang er på
+Full disktilgang kreves for å finne alle filer.
+Gi full disktilgang
+Hvis AllUninstaller ikke er i listen, trykk + eller dra inn symbolet som vises i Finder, og åpne appen på nytt.
+Oppdater listen
+Kontrollerer…
+Kontrollert {t}: {n} apper
+Apper
+Versjon {v}
+Søker etter filer…
+Tøm hurtigbuffer
+Slett data
+Avinstaller
+Vil du virkelig tømme hurtigbufferen til denne appen?
+Vil du virkelig slette dataene til denne appen? Du mister innstillinger, pålogginger og alt som er lagret i den.
+Vil du virkelig fjerne denne appen, dataene og alle tilhørende filer?
+Avbryt
+Ja
+{n} objekter, {s}.
+De flyttes til papirkurven.
+De slettes permanent og kan ikke gjenopprettes.
+Program
+Hurtigbuffer
+Data
+Komponent
+Appen
+Inneholder appens ID
+Starter et program inni appen
+Samme navn som appen: kontroller
+Mappe som kan deles med andre apper
+Inneholder dokumenter: kontroller før valg
+{a} er åpen. Avslutt den og prøv igjen.
+Appen kunne ikke fjernes, så ingenting annet er endret. Kontroller full disktilgang.
+Flyttet til papirkurven: {n} objekter.
+Slettet permanent: {n} objekter.
+Ikke fjernet:
+{a} ble flyttet til papirkurven
+Tøm papirkurven for å slette den permanent.
+OK
+Ikke vis denne meldingen igjen
+Ingenting i loggen ennå.
+permanent
+Utseende
+Tema
+Følg systemet
+Lyst
+Mørkt
+Avinstallering
+Slett permanent uten å bruke papirkurven
+Gjelder også hurtigbuffer og data. Det du sletter slik, kan ikke gjenopprettes.
+Minn meg på å tømme papirkurven
+Tillatelser
+Info
+Appinfo
+Se etter oppdateringer
+Alle rettigheter forbeholdt.
+@fi
+Yleiskatsaus
+Historia
+Asetukset
+Etsi
+{n} appia löytyi. Valitse yksi vasemmalta.
+Koko levyn käyttöoikeus on päällä
+Kaikkien tiedostojen löytäminen vaatii koko levyn käyttöoikeuden.
+Anna koko levyn käyttöoikeus
+Jos AllUninstaller ei ole luettelossa, paina + tai vedä Finderissa näkyvä kuvake siihen ja avaa appi uudelleen.
+Päivitä luettelo
+Tarkistetaan…
+Tarkistettu {t}: {n} appia
+Apit
+Versio {v}
+Etsitään tiedostoja…
+Tyhjennä välimuisti
+Poista tiedot
+Poista asennus
+Haluatko varmasti tyhjentää tämän apin välimuistin?
+Haluatko varmasti poistaa tämän apin tiedot? Menetät asetukset, kirjautumiset ja kaiken siihen tallennetun.
+Haluatko varmasti poistaa tämän apin, sen tiedot ja kaikki siihen liittyvät tiedostot?
+Kumoa
+Kyllä
+{n} kohdetta, {s}.
+Ne siirretään roskakoriin.
+Ne poistetaan pysyvästi, eikä niitä voi palauttaa.
+Ohjelma
+Välimuisti
+Tiedot
+Osa
+Appi
+Sisältää apin tunnisteen
+Käynnistää apin sisällä olevan ohjelman
+Sama nimi kuin apilla: tarkista
+Kansio voi olla muidenkin appien käytössä
+Sisältää dokumentteja: tarkista ennen valintaa
+{a} on auki. Lopeta se ja yritä uudelleen.
+Appia ei voitu poistaa, joten muuta ei muutettu. Tarkista koko levyn käyttöoikeus.
+Siirretty roskakoriin: {n} kohdetta.
+Poistettu pysyvästi: {n} kohdetta.
+Ei poistettu:
+{a} siirrettiin roskakoriin
+Poista se pysyvästi tyhjentämällä roskakori.
+OK
+Älä näytä tätä viestiä uudelleen
+Historia on vielä tyhjä.
+pysyvä
+Ulkoasu
+Teema
+Järjestelmän mukaan
+Vaalea
+Tumma
+Asennuksen poisto
+Poista pysyvästi ilman roskakoria
+Koskee myös välimuistia ja tietoja. Näin poistettua ei voi palauttaa.
+Muistuta roskakorin tyhjentämisestä
+Käyttöoikeudet
+Tietoja
+Tietoja apista
+Tarkista päivitykset
+Kaikki oikeudet pidätetään.
+@pl
+Przegląd
+Historia
+Ustawienia
+Szukaj
+Znalezione aplikacje: {n}. Wybierz jedną po lewej.
+Pełny dostęp do dysku jest włączony
+Do znalezienia wszystkich plików potrzebny jest pełny dostęp do dysku.
+Przyznaj pełny dostęp do dysku
+Jeśli AllUninstaller nie ma na liście, naciśnij + lub przeciągnij ikonę pokazaną w Finderze i otwórz aplikację ponownie.
+Odśwież listę
+Sprawdzanie…
+Sprawdzono o {t}, aplikacje: {n}
+Aplikacje
+Wersja {v}
+Szukanie plików…
+Wyczyść pamięć podręczną
+Usuń dane
+Odinstaluj
+Czy na pewno wyczyścić pamięć podręczną tej aplikacji?
+Czy na pewno usunąć dane tej aplikacji? Utracisz ustawienia, logowania i wszystko, co w niej zapisano.
+Czy na pewno usunąć tę aplikację, jej dane i wszystkie powiązane pliki?
+Anuluj
+Tak
+Rzeczy: {n}, {s}.
+Zostaną przeniesione do Kosza.
+Zostaną trwale usunięte i nie będzie można ich odzyskać.
+Program
+Pamięć podręczna
+Dane
+Składnik
+Aplikacja
+Zawiera identyfikator aplikacji
+Uruchamia program z wnętrza aplikacji
+Taka sama nazwa jak aplikacji: sprawdź
+Folder może być współdzielony z innymi aplikacjami
+Zawiera dokumenty: sprawdź przed zaznaczeniem
+{a} jest otwarta. Zamknij ją i spróbuj ponownie.
+Nie udało się usunąć aplikacji, więc nic więcej nie zmieniono. Sprawdź pełny dostęp do dysku.
+Przeniesiono do Kosza: {n}.
+Trwale usunięto: {n}.
+Nie usunięto:
+Przeniesiono {a} do Kosza
+Aby usunąć trwale, opróżnij Kosz.
+OK
+Nie pokazuj więcej tego komunikatu
+Historia jest jeszcze pusta.
+trwale
+Wygląd
+Motyw
+Zgodny z systemem
+Jasny
+Ciemny
+Odinstalowywanie
+Usuwaj trwale, z pominięciem Kosza
+Dotyczy też pamięci podręcznej i danych. Tak usuniętych rzeczy nie można odzyskać.
+Przypominaj o opróżnieniu Kosza
+Uprawnienia
+Informacje
+O aplikacji
+Sprawdź uaktualnienia
+Wszelkie prawa zastrzeżone.
+@cs
+Přehled
+Historie
+Nastavení
+Hledat
+Nalezené aplikace: {n}. Vyberte jednu vlevo.
+Plný přístup k disku je zapnutý
+K nalezení všech souborů je nutný plný přístup k disku.
+Udělit plný přístup k disku
+Pokud AllUninstaller v seznamu chybí, klikněte na + nebo přetáhněte ikonu zobrazenou ve Finderu a aplikaci znovu otevřete.
+Obnovit seznam
+Ověřování…
+Ověřeno v {t}, aplikace: {n}
+Aplikace
+Verze {v}
+Hledání souborů…
+Vymazat mezipaměť
+Smazat data
+Odinstalovat
+Opravdu chcete vymazat mezipaměť této aplikace?
+Opravdu chcete smazat data této aplikace? Přijdete o nastavení, přihlášení a vše, co je v ní uloženo.
+Opravdu chcete odstranit tuto aplikaci, její data a všechny související soubory?
+Zrušit
+Ano
+Položky: {n}, {s}.
+Budou přesunuty do koše.
+Budou trvale smazány a nepůjde je obnovit.
+Program
+Mezipaměť
+Data
+Součást
+Aplikace
+Obsahuje identifikátor aplikace
+Spouští program uvnitř aplikace
+Stejný název jako aplikace: zkontrolujte
+Složka může být sdílena s jinými aplikacemi
+Obsahuje dokumenty: před výběrem zkontrolujte
+{a} je spuštěná. Ukončete ji a zkuste to znovu.
+Aplikaci se nepodařilo odstranit, nic dalšího se nezměnilo. Zkontrolujte plný přístup k disku.
+Přesunuto do koše: {n}.
+Trvale smazáno: {n}.
+Neodstraněno:
+Aplikace {a} byla přesunuta do koše
+Trvale ji smažete vysypáním koše.
+OK
+Tuto zprávu už nezobrazovat
+Historie je zatím prázdná.
+trvale
+Vzhled
+Motiv
+Podle systému
+Světlý
+Tmavý
+Odinstalace
+Mazat trvale, bez koše
+Platí i pro mezipaměť a data. Takto smazané položky nelze obnovit.
+Připomínat vysypání koše
+Oprávnění
+Informace
+O aplikaci
+Zkontrolovat aktualizace
+Všechna práva vyhrazena.
+@sk
+Prehľad
+História
+Nastavenia
+Hľadať
+Nájdené aplikácie: {n}. Vyberte jednu vľavo.
+Plný prístup k disku je zapnutý
+Na nájdenie všetkých súborov je potrebný plný prístup k disku.
+Udeliť plný prístup k disku
+Ak AllUninstaller v zozname chýba, kliknite na + alebo presuňte ikonu zobrazenú vo Finderi a aplikáciu znova otvorte.
+Obnoviť zoznam
+Overuje sa…
+Overené o {t}, aplikácie: {n}
+Aplikácie
+Verzia {v}
+Hľadajú sa súbory…
+Vymazať cache
+Vymazať dáta
+Odinštalovať
+Naozaj chcete vymazať cache tejto aplikácie?
+Naozaj chcete vymazať dáta tejto aplikácie? Prídete o nastavenia, prihlásenia a všetko, čo je v nej uložené.
+Naozaj chcete odstrániť túto aplikáciu, jej dáta a všetky súvisiace súbory?
+Zrušiť
+Áno
+Položky: {n}, {s}.
+Presunú sa do koša.
+Natrvalo sa vymažú a nebude ich možné obnoviť.
+Program
+Cache
+Dáta
+Súčasť
+Aplikácia
+Obsahuje identifikátor aplikácie
+Spúšťa program vnútri aplikácie
+Rovnaký názov ako aplikácia: skontrolujte
+Priečinok môže byť zdieľaný s inými aplikáciami
+Obsahuje dokumenty: pred výberom skontrolujte
+{a} je spustená. Ukončite ju a skúste znova.
+Aplikáciu sa nepodarilo odstrániť, nič ďalšie sa nezmenilo. Skontrolujte plný prístup k disku.
+Presunuté do koša: {n}.
+Natrvalo vymazané: {n}.
+Neodstránené:
+Aplikácia {a} bola presunutá do koša
+Natrvalo ju vymažete vyprázdnením koša.
+OK
+Túto správu už nezobrazovať
+História je zatiaľ prázdna.
+natrvalo
+Vzhľad
+Téma
+Podľa systému
+Svetlá
+Tmavá
+Odinštalovanie
+Mazať natrvalo, bez koša
+Platí aj pre cache a dáta. Takto vymazané položky sa nedajú obnoviť.
+Pripomínať vyprázdnenie koša
+Povolenia
+Informácie
+O aplikácii
+Skontrolovať aktualizácie
+Všetky práva vyhradené.
+@sl
+Pregled
+Zgodovina
+Nastavitve
+Iskanje
+Najdene aplikacije: {n}. Izberite eno na levi.
+Poln dostop do diska je vklopljen
+Za iskanje vseh datotek je potreben poln dostop do diska.
+Dovoli poln dostop do diska
+Če AllUninstaller ni na seznamu, pritisnite + ali povlecite ikono, prikazano v Finderju, in znova odprite aplikacijo.
+Osveži seznam
+Preverjanje…
+Preverjeno ob {t}, aplikacije: {n}
+Aplikacije
+Različica {v}
+Iskanje datotek…
+Počisti predpomnilnik
+Izbriši podatke
+Odstrani
+Ali res želite počistiti predpomnilnik te aplikacije?
+Ali res želite izbrisati podatke te aplikacije? Izgubili boste nastavitve, prijave in vse, kar je shranjeno v njej.
+Ali res želite odstraniti to aplikacijo, njene podatke in vse povezane datoteke?
+Prekliči
+Da
+Predmeti: {n}, {s}.
+Premaknjeni bodo v koš.
+Trajno bodo izbrisani in jih ne bo mogoče obnoviti.
+Program
+Predpomnilnik
+Podatki
+Komponenta
+Aplikacija
+Vsebuje identifikator aplikacije
+Zažene program znotraj aplikacije
+Enako ime kot aplikacija: preverite
+Mapa je lahko v skupni rabi z drugimi aplikacijami
+Vsebuje dokumente: pred izbiro preverite
+{a} je odprta. Zaprite jo in poskusite znova.
+Aplikacije ni bilo mogoče odstraniti, zato ni bilo spremenjeno nič drugega. Preverite poln dostop do diska.
+Premaknjeno v koš: {n}.
+Trajno izbrisano: {n}.
+Ni odstranjeno:
+Aplikacija {a} je bila premaknjena v koš
+Za trajni izbris izpraznite koš.
+V redu
+Tega sporočila ne prikaži več
+Zgodovina je še prazna.
+trajno
+Videz
+Tema
+Kot sistem
+Svetla
+Temna
+Odstranjevanje
+Izbriši trajno, brez koša
+Velja tudi za predpomnilnik in podatke. Tako izbrisanega ni mogoče obnoviti.
+Opomni me, naj izpraznim koš
+Dovoljenja
+Informacije
+O aplikaciji
+Preveri posodobitve
+Vse pravice pridržane.
+@hr
+Pregled
+Povijest
+Postavke
+Pretraži
+Pronađene aplikacije: {n}. Odaberite jednu slijeva.
+Puni pristup disku je uključen
+Za pronalaženje svih datoteka potreban je puni pristup disku.
+Dopusti puni pristup disku
+Ako AllUninstaller nije na popisu, pritisnite + ili povucite ikonu prikazanu u Finderu i ponovno otvorite aplikaciju.
+Osvježi popis
+Provjera…
+Provjereno u {t}, aplikacije: {n}
+Aplikacije
+Verzija {v}
+Traženje datoteka…
+Očisti predmemoriju
+Izbriši podatke
+Deinstaliraj
+Želite li zaista očistiti predmemoriju ove aplikacije?
+Želite li zaista izbrisati podatke ove aplikacije? Izgubit ćete postavke, prijave i sve što je u njoj spremljeno.
+Želite li zaista ukloniti ovu aplikaciju, njezine podatke i sve povezane datoteke?
+Odustani
+Da
+Stavke: {n}, {s}.
+Premjestit će se u smeće.
+Trajno će se izbrisati i neće se moći vratiti.
+Program
+Predmemorija
+Podaci
+Komponenta
+Aplikacija
+Sadrži identifikator aplikacije
+Pokreće program unutar aplikacije
+Isto ime kao aplikacija: provjerite
+Mapu možda dijele i druge aplikacije
+Sadrži dokumente: provjerite prije odabira
+{a} je otvorena. Zatvorite je i pokušajte ponovno.
+Aplikaciju nije bilo moguće ukloniti pa ništa drugo nije dirano. Provjerite puni pristup disku.
+Premješteno u smeće: {n}.
+Trajno izbrisano: {n}.
+Nije uklonjeno:
+Aplikacija {a} premještena je u smeće
+Za trajno brisanje ispraznite smeće.
+U redu
+Ne prikazuj više ovu poruku
+U povijesti još nema ničega.
+trajno
+Izgled
+Tema
+Kao sustav
+Svijetla
+Tamna
+Deinstalacija
+Izbriši trajno, bez smeća
+Vrijedi i za predmemoriju i podatke. Ovako izbrisano ne može se vratiti.
+Podsjeti me da ispraznim smeće
+Dopuštenja
+Informacije
+O aplikaciji
+Provjeri ažuriranja
+Sva prava pridržana.
+@sr
+Преглед
+Историја
+Подешавања
+Претрага
+Пронађене апликације: {n}. Изаберите једну слева.
+Пун приступ диску је укључен
+За проналажење свих датотека потребан је пун приступ диску.
+Дозволи пун приступ диску
+Ако AllUninstaller није на списку, притисните + или превуците икону приказану у Finder-у и поново отворите апликацију.
+Освежи списак
+Провера…
+Проверено у {t}, апликације: {n}
+Апликације
+Верзија {v}
+Тражење датотека…
+Обриши кеш
+Обриши податке
+Деинсталирај
+Да ли заиста желите да обришете кеш ове апликације?
+Да ли заиста желите да обришете податке ове апликације? Изгубићете подешавања, пријаве и све што је у њој сачувано.
+Да ли заиста желите да уклоните ову апликацију, њене податке и све повезане датотеке?
+Откажи
+Да
+Ставке: {n}, {s}.
+Биће премештене у смеће.
+Биће трајно обрисане и неће моћи да се врате.
+Програм
+Кеш
+Подаци
+Компонента
+Апликација
+Садржи идентификатор апликације
+Покреће програм унутар апликације
+Исто име као апликација: проверите
+Фасциклу можда деле и друге апликације
+Садржи документе: проверите пре избора
+{a} је отворена. Затворите је и покушајте поново.
+Апликација није могла да се уклони, па ништа друго није дирано. Проверите пун приступ диску.
+Премештено у смеће: {n}.
+Трајно обрисано: {n}.
+Није уклоњено:
+Апликација {a} је премештена у смеће
+За трајно брисање испразните смеће.
+У реду
+Не приказуј више ову поруку
+Историја је још празна.
+трајно
+Изглед
+Тема
+Као систем
+Светла
+Тамна
+Деинсталација
+Бриши трајно, без смећа
+Важи и за кеш и податке. Овако обрисано не може да се врати.
+Подсети ме да испразним смеће
+Дозволе
+Информације
+О апликацији
+Провери ажурирања
+Сва права задржана.
+@hu
+Áttekintés
+Előzmények
+Beállítások
+Keresés
+{n} app található. Válasszon egyet bal oldalon.
+A teljes lemezhozzáférés be van kapcsolva
+Az összes fájl megtalálásához teljes lemezhozzáférés szükséges.
+Teljes lemezhozzáférés megadása
+Ha az AllUninstaller nincs a listán, kattintson a + gombra, vagy húzza be a Finderben látható ikont, majd nyissa meg újra az appot.
+Lista frissítése
+Ellenőrzés…
+Ellenőrizve: {t}, {n} app
+Appok
+{v} verzió
+Fájlok keresése…
+Gyorsítótár ürítése
+Adatok törlése
+Eltávolítás
+Biztosan üríti az app gyorsítótárát?
+Biztosan törli az app adatait? Elvesznek a beállítások, a bejelentkezések és minden benne mentett tartalom.
+Biztosan eltávolítja ezt az appot, az adatait és az összes kapcsolódó fájlt?
+Mégsem
+Igen
+{n} elem, {s}.
+A Kukába kerülnek.
+Véglegesen törlődnek, és nem állíthatók helyre.
+Alkalmazás
+Gyorsítótár
+Adatok
+Összetevő
+Az app
+Tartalmazza az app azonosítóját
+Az appon belüli programot indít
+Neve egyezik az appéval: ellenőrizze
+Más appokkal is megosztott mappa lehet
+Dokumentumokat tartalmaz: kijelölés előtt ellenőrizze
+A(z) {a} meg van nyitva. Lépjen ki belőle, majd próbálja újra.
+Az appot nem sikerült eltávolítani, ezért más sem változott. Ellenőrizze a teljes lemezhozzáférést.
+A Kukába helyezve: {n} elem.
+Véglegesen törölve: {n} elem.
+Nem lett eltávolítva:
+A(z) {a} a Kukába került
+A végleges törléshez ürítse ki a Kukát.
+OK
+Ne jelenjen meg többé ez az üzenet
+Az előzmények még üresek.
+végleges
+Megjelenés
+Téma
+Rendszer szerint
+Világos
+Sötét
+Eltávolítás módja
+Végleges törlés a Kuka kihagyásával
+A gyorsítótárra és az adatokra is vonatkozik. Az így törölt elemek nem állíthatók helyre.
+Emlékeztessen a Kuka ürítésére
+Engedélyek
+Infó
+Az appról
+Frissítések keresése
+Minden jog fenntartva.
+@ro
+Prezentare
+Istoric
+Configurări
+Căutare
+{n} aplicații găsite. Alege una din stânga.
+Accesul complet la disc este activ
+Este necesar accesul complet la disc pentru a găsi toate fișierele.
+Acordă acces complet la disc
+Dacă AllUninstaller nu e în listă, apasă + sau trage pictograma afișată în Finder, apoi redeschide aplicația.
+Actualizează lista
+Se verifică…
+Verificat la {t}: {n} aplicații
+Aplicații
+Versiunea {v}
+Se caută fișiere…
+Golește cache-ul
+Șterge datele
+Dezinstalează
+Sigur vrei să golești cache-ul acestei aplicații?
+Sigur vrei să ștergi datele acestei aplicații? Vei pierde configurările, autentificările și tot ce e salvat în ea.
+Sigur vrei să elimini această aplicație, datele ei și toate fișierele asociate?
+Anulează
+Da
+{n} elemente, {s}.
+Vor fi mutate la coșul de gunoi.
+Vor fi șterse definitiv și nu vor putea fi recuperate.
+Aplicație
+Cache
+Date
+Componentă
+Aplicația
+Conține identificatorul aplicației
+Pornește un program din interiorul aplicației
+Același nume ca aplicația: verifică
+Dosar care poate fi partajat cu alte aplicații
+Conține documente: verifică înainte de selectare
+{a} este deschisă. Închide-o și încearcă din nou.
+Aplicația nu a putut fi eliminată, deci nimic altceva nu a fost modificat. Verifică accesul complet la disc.
+Mutate la coșul de gunoi: {n} elemente.
+Șterse definitiv: {n} elemente.
+Neeliminate:
+{a} a fost mutată la coșul de gunoi
+Pentru ștergere definitivă, golește coșul de gunoi.
+OK
+Nu mai afișa acest mesaj
+Nu există încă nimic în istoric.
+definitiv
+Aspect
+Temă
+Ca sistemul
+Luminoasă
+Întunecată
+Dezinstalare
+Șterge definitiv, fără coșul de gunoi
+Se aplică și pentru cache și date. Ce ștergi astfel nu poate fi recuperat.
+Amintește-mi să golesc coșul de gunoi
+Permisiuni
+Informații
+Despre aplicație
+Caută actualizări
+Toate drepturile rezervate.
+@bg
+Преглед
+История
+Настройки
+Търсене
+Намерени приложения: {n}. Изберете едно вляво.
+Пълният достъп до диска е включен
+За намиране на всички файлове е нужен пълен достъп до диска.
+Дай пълен достъп до диска
+Ако AllUninstaller липсва в списъка, натиснете + или плъзнете иконата, показана във Finder, и отворете отново приложението.
+Обнови списъка
+Проверка…
+Проверено в {t}, приложения: {n}
+Приложения
+Версия {v}
+Търсене на файлове…
+Изчисти кеша
+Изтрий данните
+Деинсталирай
+Наистина ли искате да изчистите кеша на това приложение?
+Наистина ли искате да изтриете данните на това приложение? Ще загубите настройки, влизания и всичко запазено в него.
+Наистина ли искате да премахнете това приложение, данните му и всички свързани файлове?
+Отказ
+Да
+Обекти: {n}, {s}.
+Ще бъдат преместени в кошчето.
+Ще бъдат изтрити окончателно и не могат да се възстановят.
+Програма
+Кеш
+Данни
+Компонент
+Приложението
+Съдържа идентификатора на приложението
+Стартира програма вътре в приложението
+Същото име като приложението: проверете
+Папка, която може да се споделя с други приложения
+Съдържа документи: проверете преди избор
+{a} е отворено. Затворете го и опитайте пак.
+Приложението не можа да се премахне, затова нищо друго не е променено. Проверете пълния достъп до диска.
+Преместени в кошчето: {n}.
+Окончателно изтрити: {n}.
+Непремахнати:
+{a} е преместено в кошчето
+За окончателно изтриване изпразнете кошчето.
+OK
+Не показвай повече това съобщение
+Историята все още е празна.
+окончателно
+Облик
+Тема
+Като системата
+Светла
+Тъмна
+Деинсталиране
+Изтривай окончателно, без кошчето
+Важи и за кеша и данните. Изтритото така не може да се възстанови.
+Напомняй ми да изпразня кошчето
+Разрешения
+Информация
+За приложението
+Провери за обновления
+Всички права запазени.
+@el
+Επισκόπηση
+Ιστορικό
+Ρυθμίσεις
+Αναζήτηση
+Βρέθηκαν {n} εφαρμογές. Επιλέξτε μία αριστερά.
+Η πλήρης πρόσβαση στον δίσκο είναι ενεργή
+Απαιτείται πλήρης πρόσβαση στον δίσκο για την εύρεση όλων των αρχείων.
+Παραχώρηση πλήρους πρόσβασης στον δίσκο
+Αν το AllUninstaller δεν εμφανίζεται, πατήστε + ή σύρετε το εικονίδιο που φαίνεται στο Finder και ανοίξτε ξανά την εφαρμογή.
+Ανανέωση λίστας
+Γίνεται έλεγχος…
+Ελέγχθηκε στις {t}: {n} εφαρμογές
+Εφαρμογές
+Έκδοση {v}
+Αναζήτηση αρχείων…
+Εκκαθάριση cache
+Διαγραφή δεδομένων
+Απεγκατάσταση
+Θέλετε σίγουρα να εκκαθαρίσετε την cache αυτής της εφαρμογής;
+Θέλετε σίγουρα να διαγράψετε τα δεδομένα της εφαρμογής; Θα χαθούν ρυθμίσεις, συνδέσεις και ό,τι είναι αποθηκευμένο σε αυτήν.
+Θέλετε σίγουρα να αφαιρέσετε την εφαρμογή, τα δεδομένα της και όλα τα σχετικά αρχεία;
+Ακύρωση
+Ναι
+{n} στοιχεία, {s}.
+Θα μετακινηθούν στον Κάδο.
+Θα διαγραφούν οριστικά και δεν θα μπορούν να ανακτηθούν.
+Εφαρμογή
+Cache
+Δεδομένα
+Στοιχείο
+Η εφαρμογή
+Περιέχει το αναγνωριστικό της εφαρμογής
+Εκκινεί πρόγραμμα μέσα από την εφαρμογή
+Ίδιο όνομα με την εφαρμογή: ελέγξτε
+Φάκελος που ίσως μοιράζεται με άλλες εφαρμογές
+Περιέχει έγγραφα: ελέγξτε πριν την επιλογή
+Το {a} είναι ανοιχτό. Τερματίστε το και δοκιμάστε ξανά.
+Δεν ήταν δυνατή η αφαίρεση της εφαρμογής, οπότε δεν άλλαξε τίποτα άλλο. Ελέγξτε την πλήρη πρόσβαση στον δίσκο.
+Μετακινήθηκαν στον Κάδο: {n} στοιχεία.
+Διαγράφηκαν οριστικά: {n} στοιχεία.
+Δεν αφαιρέθηκαν:
+Το {a} μετακινήθηκε στον Κάδο
+Για οριστική διαγραφή, αδειάστε τον Κάδο.
+OK
+Να μην εμφανιστεί ξανά αυτό το μήνυμα
+Το ιστορικό είναι ακόμη κενό.
+οριστικά
+Εμφάνιση
+Θέμα
+Όπως το σύστημα
+Ανοιχτό
+Σκούρο
+Απεγκατάσταση εφαρμογών
+Οριστική διαγραφή, χωρίς τον Κάδο
+Ισχύει και για cache και δεδομένα. Ό,τι διαγράφετε έτσι δεν ανακτάται.
+Υπενθύμιση για άδειασμα του Κάδου
+Άδειες
+Πληροφορίες
+Σχετικά με την εφαρμογή
+Έλεγχος για ενημερώσεις
+Με επιφύλαξη παντός δικαιώματος.
+@ru
+Обзор
+История
+Настройки
+Поиск
+Найдено приложений: {n}. Выберите одно слева.
+Полный доступ к диску включён
+Чтобы найти все файлы, нужен полный доступ к диску.
+Предоставить полный доступ к диску
+Если AllUninstaller нет в списке, нажмите + или перетащите значок, показанный в Finder, и снова откройте приложение.
+Обновить список
+Проверка…
+Проверено в {t}, приложений: {n}
+Приложения
+Версия {v}
+Поиск файлов…
+Очистить кэш
+Удалить данные
+Деинсталлировать
+Вы действительно хотите очистить кэш этого приложения?
+Вы действительно хотите удалить данные этого приложения? Вы потеряете настройки, входы и всё сохранённое в нём.
+Вы действительно хотите удалить это приложение, его данные и все связанные файлы?
+Отменить
+Да
+Объектов: {n}, {s}.
+Они будут перемещены в Корзину.
+Они будут удалены навсегда без возможности восстановления.
+Программа
+Кэш
+Данные
+Компонент
+Приложение
+Содержит идентификатор приложения
+Запускает программу внутри приложения
+Имя совпадает с приложением: проверьте
+Папка может использоваться другими приложениями
+Содержит документы: проверьте перед выбором
+{a} открыто. Завершите его и повторите попытку.
+Не удалось удалить приложение, поэтому больше ничего не изменено. Проверьте полный доступ к диску.
+Перемещено в Корзину: {n}.
+Удалено навсегда: {n}.
+Не удалены:
+{a} перемещено в Корзину
+Чтобы удалить навсегда, очистите Корзину.
+OK
+Больше не показывать это сообщение
+В истории пока пусто.
+навсегда
+Оформление
+Тема
+Как в системе
+Светлая
+Тёмная
+Деинсталляция
+Удалять навсегда, минуя Корзину
+Действует и на кэш с данными. Удалённое так восстановить нельзя.
+Напоминать очистить Корзину
+Разрешения
+Информация
+О приложении
+Проверить обновления
+Все права защищены.
+@uk
+Огляд
+Історія
+Параметри
+Пошук
+Знайдено програм: {n}. Виберіть одну ліворуч.
+Повний доступ до диска увімкнено
+Щоб знайти всі файли, потрібен повний доступ до диска.
+Надати повний доступ до диска
+Якщо AllUninstaller немає у списку, натисніть + або перетягніть значок, показаний у Finder, і знову відкрийте програму.
+Оновити список
+Перевірка…
+Перевірено о {t}, програм: {n}
+Програми
+Версія {v}
+Пошук файлів…
+Очистити кеш
+Видалити дані
+Деінсталювати
+Ви справді хочете очистити кеш цієї програми?
+Ви справді хочете видалити дані цієї програми? Ви втратите параметри, входи та все збережене в ній.
+Ви справді хочете видалити цю програму, її дані та всі пов’язані файли?
+Скасувати
+Так
+Об’єктів: {n}, {s}.
+Їх буде переміщено в Смітник.
+Їх буде видалено назавжди без можливості відновлення.
+Застосунок
+Кеш
+Дані
+Компонент
+Програма
+Містить ідентифікатор програми
+Запускає програму всередині застосунку
+Назва збігається з програмою: перевірте
+Папкою можуть користуватися інші програми
+Містить документи: перевірте перед вибором
+{a} відкрито. Завершіть її та спробуйте ще раз.
+Не вдалося видалити програму, тому більше нічого не змінено. Перевірте повний доступ до диска.
+Переміщено в Смітник: {n}.
+Видалено назавжди: {n}.
+Не видалено:
+{a} переміщено в Смітник
+Щоб видалити назавжди, спорожніть Смітник.
+OK
+Більше не показувати це повідомлення
+В історії поки порожньо.
+назавжди
+Вигляд
+Тема
+Як у системі
+Світла
+Темна
+Деінсталяція
+Видаляти назавжди, оминаючи Смітник
+Стосується також кешу й даних. Видалене так відновити неможливо.
+Нагадувати спорожнити Смітник
+Дозволи
+Інформація
+Про програму
+Перевірити оновлення
+Усі права захищено.
+@tr
+Genel Bakış
+Geçmiş
+Ayarlar
+Ara
+{n} uygulama bulundu. Soldan birini seçin.
+Tam Disk Erişimi açık
+Tüm dosyaları bulmak için Tam Disk Erişimi gerekiyor.
+Tam Disk Erişimi ver
+AllUninstaller listede yoksa + düğmesine basın veya Finder’da gösterilen simgeyi sürükleyin, sonra uygulamayı yeniden açın.
+Listeyi yenile
+Denetleniyor…
+Denetlendi ({t}): {n} uygulama
+Uygulamalar
+Sürüm {v}
+Dosyalar aranıyor…
+Önbelleği temizle
+Verileri sil
+Kaldır
+Bu uygulamanın önbelleğini temizlemek istediğinizden emin misiniz?
+Bu uygulamanın verilerini silmek istediğinizden emin misiniz? Ayarları, oturumları ve içinde kayıtlı her şeyi kaybedersiniz.
+Bu uygulamayı, verilerini ve ilgili tüm dosyaları kaldırmak istediğinizden emin misiniz?
+Vazgeç
+Evet
+{n} öğe, {s}.
+Çöp Sepeti’ne taşınacaklar.
+Kalıcı olarak silinecekler ve kurtarılamayacaklar.
+Program
+Önbellek
+Veriler
+Bileşen
+Uygulama
+Uygulamanın kimliğini içeriyor
+Uygulamanın içindeki bir programı başlatıyor
+Uygulamayla aynı ad: kontrol edin
+Başka uygulamalarla paylaşılıyor olabilen klasör
+Belge içeriyor: seçmeden önce kontrol edin
+{a} açık. Uygulamadan çıkıp yeniden deneyin.
+Uygulama kaldırılamadı, bu yüzden başka hiçbir şeye dokunulmadı. Tam Disk Erişimi’ni kontrol edin.
+Çöp Sepeti’ne taşındı: {n} öğe.
+Kalıcı olarak silindi: {n} öğe.
+Kaldırılamayanlar:
+{a} Çöp Sepeti’ne taşındı
+Kalıcı olarak silmek için Çöp Sepeti’ni boşaltın.
+Tamam
+Bu iletiyi bir daha gösterme
+Geçmişte henüz bir şey yok.
+kalıcı
+Görünüm
+Tema
+Sistemi izle
+Açık
+Koyu
+Kaldırma
+Çöp Sepeti’ni kullanmadan kalıcı olarak sil
+Önbellek ve veriler için de geçerlidir. Bu şekilde silinenler kurtarılamaz.
+Çöp Sepeti’ni boşaltmamı hatırlat
+İzinler
+Bilgi
+Uygulama bilgisi
+Güncellemeleri denetle
+Tüm hakları saklıdır.
+@ar
+نظرة عامة
+السجل
+الإعدادات
+بحث
+عدد التطبيقات: {n}. اختر تطبيقًا من القائمة الجانبية.
+الوصول الكامل إلى القرص مفعّل
+يلزم الوصول الكامل إلى القرص للعثور على كل الملفات.
+منح الوصول الكامل إلى القرص
+إذا لم يظهر AllUninstaller في القائمة، فاضغط + أو اسحب الأيقونة الظاهرة في Finder، ثم أعد فتح التطبيق.
+تحديث القائمة
+جارٍ التحقق…
+تم التحقق في {t}، عدد التطبيقات: {n}
+التطبيقات
+الإصدار {v}
+جارٍ البحث عن الملفات…
+مسح ذاكرة التخزين المؤقت
+حذف البيانات
+إلغاء التثبيت
+هل تريد بالتأكيد مسح ذاكرة التخزين المؤقت لهذا التطبيق؟
+هل تريد بالتأكيد حذف بيانات هذا التطبيق؟ ستفقد الإعدادات وعمليات تسجيل الدخول وكل ما هو محفوظ فيه.
+هل تريد بالتأكيد إزالة هذا التطبيق وبياناته وكل الملفات المرتبطة به؟
+إلغاء
+نعم
+العناصر: {n}، {s}.
+سيتم نقلها إلى سلة المهملات.
+سيتم حذفها نهائيًا ولا يمكن استعادتها.
+تطبيق
+ذاكرة مؤقتة
+بيانات
+مكوّن
+التطبيق
+يحتوي على معرّف التطبيق
+يشغّل برنامجًا داخل التطبيق
+بنفس اسم التطبيق: تحقق منه
+مجلد قد تشاركه تطبيقات أخرى
+يحتوي على مستندات: تحقق قبل التحديد
+{a} مفتوح. أنهِه ثم حاول مجددًا.
+تعذرت إزالة التطبيق، لذا لم يتغير أي شيء آخر. تحقق من الوصول الكامل إلى القرص.
+العناصر المنقولة إلى سلة المهملات: {n}.
+العناصر المحذوفة نهائيًا: {n}.
+لم تتم إزالة:
+تم نقل {a} إلى سلة المهملات
+لحذفه نهائيًا، أفرغ سلة المهملات.
+موافق
+عدم إظهار هذه الرسالة مجددًا
+لا يوجد شيء في السجل بعد.
+نهائي
+المظهر
+السمة
+حسب النظام
+فاتح
+داكن
+إلغاء تثبيت التطبيقات
+الحذف نهائيًا دون سلة المهملات
+ينطبق أيضًا على الذاكرة المؤقتة والبيانات. لا يمكن استعادة ما يُحذف بهذه الطريقة.
+ذكّرني بإفراغ سلة المهملات
+الأذونات
+معلومات
+معلومات التطبيق
+التحقق من وجود تحديثات
+جميع الحقوق محفوظة.
+@he
+סקירה
+היסטוריה
+הגדרות
+חיפוש
+נמצאו {n} יישומים. יש לבחור אחד מהרשימה בצד.
+גישה מלאה לדיסק מופעלת
+נדרשת גישה מלאה לדיסק כדי למצוא את כל הקבצים.
+מתן גישה מלאה לדיסק
+אם AllUninstaller לא ברשימה, יש ללחוץ על + או לגרור את הסמל שמוצג ב‑Finder, ואז לפתוח שוב את היישום.
+רענון הרשימה
+בבדיקה…
+נבדק ב‑{t}: {n} יישומים
+יישומים
+גרסה {v}
+מחפש קבצים…
+ניקוי המטמון
+מחיקת נתונים
+הסרת ההתקנה
+האם לנקות את המטמון של היישום?
+האם למחוק את נתוני היישום? ההגדרות, ההתחברויות וכל מה ששמור בו יאבדו.
+האם להסיר את היישום, את הנתונים שלו ואת כל הקבצים הקשורים?
+ביטול
+כן
+{n} פריטים, {s}.
+הם יועברו לפח.
+הם יימחקו לצמיתות ולא ניתן יהיה לשחזר אותם.
+יישום
+מטמון
+נתונים
+רכיב
+היישום
+מכיל את מזהה היישום
+מפעיל תוכנה שנמצאת בתוך היישום
+שם זהה ליישום: יש לבדוק
+תיקיה שאולי משותפת ליישומים אחרים
+מכיל מסמכים: יש לבדוק לפני הבחירה
+{a} פתוח. יש לסגור אותו ולנסות שוב.
+לא ניתן היה להסיר את היישום, ולכן דבר לא שונה. יש לבדוק את הגישה המלאה לדיסק.
+הועברו לפח: {n} פריטים.
+נמחקו לצמיתות: {n} פריטים.
+לא הוסרו:
+{a} הועבר לפח
+כדי למחוק לצמיתות, יש לרוקן את הפח.
+אישור
+אין להציג הודעה זו שוב
+אין עדיין דבר בהיסטוריה.
+לצמיתות
+מראה
+ערכת נושא
+לפי המערכת
+בהיר
+כהה
+הסרת התקנה
+מחיקה לצמיתות, ללא הפח
+חל גם על מטמון ונתונים. מה שנמחק כך לא ניתן לשחזור.
+להזכיר לי לרוקן את הפח
+הרשאות
+מידע
+אודות היישום
+חיפוש עדכונים
+כל הזכויות שמורות.
+@fa
+نمای کلی
+تاریخچه
+تنظیمات
+جستجو
+{n} برنامه پیدا شد. یکی را از فهرست کناری انتخاب کنید.
+دسترسی کامل به دیسک فعال است
+برای یافتن همهٔ فایل‌ها دسترسی کامل به دیسک لازم است.
+اعطای دسترسی کامل به دیسک
+اگر AllUninstaller در فهرست نیست، + را بزنید یا نماد نمایش‌داده‌شده در Finder را بکشید و برنامه را دوباره باز کنید.
+تازه‌سازی فهرست
+در حال بررسی…
+بررسی‌شده در {t}: {n} برنامه
+برنامه‌ها
+نسخهٔ {v}
+در حال جستجوی فایل‌ها…
+پاک کردن حافظهٔ نهان
+حذف داده‌ها
+حذف برنامه
+آیا مطمئنید می‌خواهید حافظهٔ نهان این برنامه را پاک کنید؟
+آیا مطمئنید می‌خواهید داده‌های این برنامه را حذف کنید؟ تنظیمات، ورودها و همهٔ چیزهای ذخیره‌شده در آن از دست می‌رود.
+آیا مطمئنید می‌خواهید این برنامه، داده‌ها و همهٔ فایل‌های مرتبط را حذف کنید؟
+لغو
+بله
+{n} مورد، {s}.
+به زباله‌دان منتقل می‌شوند.
+برای همیشه حذف می‌شوند و قابل بازیابی نیستند.
+برنامه
+حافظهٔ نهان
+داده‌ها
+جزء
+خود برنامه
+شامل شناسهٔ برنامه است
+برنامه‌ای داخل این برنامه را اجرا می‌کند
+هم‌نام برنامه: بررسی کنید
+پوشه‌ای که شاید با برنامه‌های دیگر مشترک باشد
+شامل سند است: پیش از انتخاب بررسی کنید
+{a} باز است. آن را ببندید و دوباره تلاش کنید.
+حذف برنامه ممکن نشد، پس چیز دیگری تغییر نکرد. دسترسی کامل به دیسک را بررسی کنید.
+منتقل‌شده به زباله‌دان: {n} مورد.
+حذف‌شده برای همیشه: {n} مورد.
+حذف نشد:
+{a} به زباله‌دان منتقل شد
+برای حذف همیشگی، زباله‌دان را خالی کنید.
+تأیید
+این پیام دیگر نمایش داده نشود
+هنوز چیزی در تاریخچه نیست.
+همیشگی
+ظاهر
+پوسته
+مطابق سیستم
+روشن
+تیره
+حذف برنامه‌ها
+حذف همیشگی، بدون زباله‌دان
+برای حافظهٔ نهان و داده‌ها هم اعمال می‌شود. آنچه این‌گونه حذف شود قابل بازیابی نیست.
+خالی کردن زباله‌دان را یادآوری کن
+مجوزها
+اطلاعات
+دربارهٔ برنامه
+بررسی به‌روزرسانی
+تمامی حقوق محفوظ است.
+@hi
+अवलोकन
+इतिहास
+सेटिंग्ज़
+खोजें
+{n} ऐप मिले। बाईं ओर से एक चुनें।
+पूर्ण डिस्क ऐक्सेस चालू है
+सभी फ़ाइलें खोजने के लिए पूर्ण डिस्क ऐक्सेस ज़रूरी है।
+पूर्ण डिस्क ऐक्सेस दें
+अगर AllUninstaller सूची में नहीं है, तो + दबाएँ या Finder में दिख रहा आइकॉन खींचकर डालें, फिर ऐप दोबारा खोलें।
+सूची रीफ़्रेश करें
+जाँच हो रही है…
+{t} पर जाँचा गया: {n} ऐप
+ऐप
+संस्करण {v}
+फ़ाइलें खोजी जा रही हैं…
+कैश साफ़ करें
+डेटा मिटाएँ
+अनइंस्टॉल करें
+क्या आप वाकई इस ऐप का कैश साफ़ करना चाहते हैं?
+क्या आप वाकई इस ऐप का डेटा मिटाना चाहते हैं? सेटिंग्ज़, लॉगइन और इसमें सहेजी हर चीज़ खो जाएगी।
+क्या आप वाकई इस ऐप, इसके डेटा और सभी संबंधित फ़ाइलों को हटाना चाहते हैं?
+रद्द करें
+हाँ
+{n} आइटम, {s}।
+इन्हें ट्रैश में भेजा जाएगा।
+ये स्थायी रूप से मिटा दिए जाएँगे और वापस नहीं मिलेंगे।
+ऐप्लिकेशन
+कैश
+डेटा
+घटक
+ऐप
+इसमें ऐप का पहचानकर्ता है
+ऐप के अंदर का एक प्रोग्राम चलाता है
+ऐप जैसा ही नाम: जाँच लें
+ऐसा फ़ोल्डर जो दूसरे ऐप के साथ साझा हो सकता है
+इसमें दस्तावेज़ हैं: चुनने से पहले जाँचें
+{a} खुला है। इसे बंद करके फिर कोशिश करें।
+ऐप हटाया नहीं जा सका, इसलिए और कुछ नहीं बदला गया। पूर्ण डिस्क ऐक्सेस जाँचें।
+ट्रैश में भेजे गए: {n} आइटम।
+स्थायी रूप से मिटाए गए: {n} आइटम।
+नहीं हटाए गए:
+{a} को ट्रैश में भेज दिया गया
+स्थायी रूप से मिटाने के लिए ट्रैश खाली करें।
+ठीक
+यह संदेश दोबारा न दिखाएँ
+इतिहास में अभी कुछ नहीं है।
+स्थायी
+रूप-रंग
+थीम
+सिस्टम के अनुसार
+हल्का
+गहरा
+अनइंस्टॉल विकल्प
+ट्रैश के बिना स्थायी रूप से मिटाएँ
+कैश और डेटा पर भी लागू। इस तरह मिटाई गई चीज़ें वापस नहीं मिलतीं।
+ट्रैश खाली करने की याद दिलाएँ
+अनुमतियाँ
+जानकारी
+ऐप की जानकारी
+अपडेट जाँचें
+सर्वाधिकार सुरक्षित।
+@bn
+সংক্ষিপ্ত বিবরণ
+ইতিহাস
+সেটিংস
+অনুসন্ধান
+{n}টি অ্যাপ পাওয়া গেছে। বাঁ দিক থেকে একটি বাছুন।
+সম্পূর্ণ ডিস্ক অ্যাক্সেস চালু আছে
+সব ফাইল খুঁজতে সম্পূর্ণ ডিস্ক অ্যাক্সেস প্রয়োজন।
+সম্পূর্ণ ডিস্ক অ্যাক্সেস দিন
+তালিকায় AllUninstaller না থাকলে + চাপুন বা Finder-এ দেখানো আইকনটি টেনে আনুন, তারপর অ্যাপটি আবার খুলুন।
+তালিকা রিফ্রেশ করুন
+যাচাই করা হচ্ছে…
+{t}-এ যাচাই করা হয়েছে: {n}টি অ্যাপ
+অ্যাপ
+সংস্করণ {v}
+ফাইল খোঁজা হচ্ছে…
+ক্যাশে মুছুন
+ডেটা মুছুন
+আনইনস্টল করুন
+আপনি কি সত্যিই এই অ্যাপের ক্যাশে মুছতে চান?
+আপনি কি সত্যিই এই অ্যাপের ডেটা মুছতে চান? সেটিংস, লগইন এবং এতে সংরক্ষিত সবকিছু হারিয়ে যাবে।
+আপনি কি সত্যিই এই অ্যাপ, এর ডেটা এবং সংশ্লিষ্ট সব ফাইল সরাতে চান?
+বাতিল
+হ্যাঁ
+{n}টি আইটেম, {s}।
+এগুলো ট্র্যাশে সরানো হবে।
+এগুলো স্থায়ীভাবে মুছে যাবে, ফেরত পাওয়া যাবে না।
+অ্যাপ্লিকেশন
+ক্যাশে
+ডেটা
+উপাদান
+অ্যাপটি
+এতে অ্যাপের শনাক্তকারী আছে
+অ্যাপের ভেতরের একটি প্রোগ্রাম চালু করে
+অ্যাপের একই নাম: যাচাই করুন
+ফোল্ডারটি অন্য অ্যাপের সঙ্গে শেয়ার করা হতে পারে
+এতে ডকুমেন্ট আছে: বাছার আগে যাচাই করুন
+{a} খোলা আছে। এটি বন্ধ করে আবার চেষ্টা করুন।
+অ্যাপটি সরানো যায়নি, তাই অন্য কিছু বদলানো হয়নি। সম্পূর্ণ ডিস্ক অ্যাক্সেস যাচাই করুন।
+ট্র্যাশে সরানো হয়েছে: {n}টি আইটেম।
+স্থায়ীভাবে মোছা হয়েছে: {n}টি আইটেম।
+সরানো হয়নি:
+{a} ট্র্যাশে সরানো হয়েছে
+স্থায়ীভাবে মুছতে ট্র্যাশ খালি করুন।
+ঠিক আছে
+এই বার্তা আর দেখাবেন না
+ইতিহাসে এখনও কিছু নেই।
+স্থায়ী
+চেহারা
+থিম
+সিস্টেম অনুযায়ী
+হালকা
+গাঢ়
+আনইনস্টল বিকল্প
+ট্র্যাশ ছাড়া স্থায়ীভাবে মুছুন
+ক্যাশে ও ডেটার ক্ষেত্রেও প্রযোজ্য। এভাবে মোছা জিনিস ফেরত পাওয়া যায় না।
+ট্র্যাশ খালি করতে মনে করিয়ে দিন
+অনুমতি
+তথ্য
+অ্যাপের তথ্য
+আপডেট আছে কি দেখুন
+সর্বস্বত্ব সংরক্ষিত।
+@th
+ภาพรวม
+ประวัติ
+การตั้งค่า
+ค้นหา
+พบแอป {n} รายการ เลือกหนึ่งรายการทางซ้าย
+เปิดการเข้าถึงดิสก์ทั้งหมดแล้ว
+ต้องมีการเข้าถึงดิสก์ทั้งหมดเพื่อค้นหาไฟล์ให้ครบ
+ให้สิทธิ์เข้าถึงดิสก์ทั้งหมด
+หากไม่มี AllUninstaller ในรายการ ให้กด + หรือลากไอคอนที่แสดงใน Finder เข้าไป แล้วเปิดแอปอีกครั้ง
+รีเฟรชรายการ
+กำลังตรวจสอบ…
+ตรวจสอบเมื่อ {t}: {n} แอป
+แอป
+เวอร์ชั่น {v}
+กำลังค้นหาไฟล์…
+ล้างแคช
+ลบข้อมูล
+ถอนการติดตั้ง
+คุณแน่ใจหรือไม่ว่าต้องการล้างแคชของแอปนี้
+คุณแน่ใจหรือไม่ว่าต้องการลบข้อมูลของแอปนี้ การตั้งค่า การเข้าสู่ระบบ และทุกอย่างที่บันทึกไว้จะหายไป
+คุณแน่ใจหรือไม่ว่าต้องการลบแอปนี้ ข้อมูล และไฟล์ที่เกี่ยวข้องทั้งหมด
+ยกเลิก
+ใช่
+{n} รายการ, {s}
+จะถูกย้ายไปยังถังขยะ
+จะถูกลบถาวรและกู้คืนไม่ได้
+แอปพลิเคชัน
+แคช
+ข้อมูล
+ส่วนประกอบ
+ตัวแอป
+มีตัวระบุของแอป
+เปิดโปรแกรมที่อยู่ภายในแอป
+ชื่อเดียวกับแอป: โปรดตรวจสอบ
+โฟลเดอร์ที่อาจใช้ร่วมกับแอปอื่น
+มีเอกสาร: ตรวจสอบก่อนเลือก
+{a} เปิดอยู่ ปิดแอปแล้วลองอีกครั้ง
+ลบแอปไม่ได้ จึงไม่ได้เปลี่ยนแปลงสิ่งอื่น โปรดตรวจสอบการเข้าถึงดิสก์ทั้งหมด
+ย้ายไปยังถังขยะแล้ว: {n} รายการ
+ลบถาวรแล้ว: {n} รายการ
+ไม่ได้ลบ:
+ย้าย {a} ไปยังถังขยะแล้ว
+หากต้องการลบถาวร ให้เทถังขยะ
+ตกลง
+ไม่ต้องแสดงข้อความนี้อีก
+ยังไม่มีประวัติ
+ถาวร
+ลักษณะ
+ธีม
+ตามระบบ
+สว่าง
+มืด
+การถอนการติดตั้ง
+ลบถาวรโดยไม่ผ่านถังขยะ
+มีผลกับแคชและข้อมูลด้วย สิ่งที่ลบแบบนี้จะกู้คืนไม่ได้
+เตือนให้เทถังขยะ
+สิทธิ์
+ข้อมูลแอป
+เกี่ยวกับแอป
+ตรวจหาอัปเดต
+สงวนลิขสิทธิ์
+@vi
+Tổng quan
+Lịch sử
+Cài đặt
+Tìm kiếm
+Tìm thấy {n} ứng dụng. Chọn một ứng dụng bên trái.
+Đã bật Quyền truy cập toàn bộ ổ đĩa
+Cần Quyền truy cập toàn bộ ổ đĩa để tìm mọi tệp.
+Cấp quyền truy cập toàn bộ ổ đĩa
+Nếu AllUninstaller không có trong danh sách, hãy nhấn + hoặc kéo biểu tượng hiển thị trong Finder vào, rồi mở lại ứng dụng.
+Làm mới danh sách
+Đang kiểm tra…
+Đã kiểm tra lúc {t}: {n} ứng dụng
+Ứng dụng
+Phiên bản {v}
+Đang tìm tệp…
+Xóa bộ nhớ đệm
+Xóa dữ liệu
+Gỡ cài đặt
+Bạn có chắc muốn xóa bộ nhớ đệm của ứng dụng này?
+Bạn có chắc muốn xóa dữ liệu của ứng dụng này? Bạn sẽ mất cài đặt, phiên đăng nhập và mọi thứ đã lưu trong đó.
+Bạn có chắc muốn gỡ ứng dụng này, dữ liệu và mọi tệp liên quan?
+Hủy
+Có
+{n} mục, {s}.
+Các mục sẽ được chuyển vào Thùng rác.
+Các mục sẽ bị xóa vĩnh viễn và không thể khôi phục.
+Ứng dụng
+Bộ nhớ đệm
+Dữ liệu
+Thành phần
+Bản thân ứng dụng
+Chứa mã định danh của ứng dụng
+Khởi chạy một chương trình bên trong ứng dụng
+Trùng tên với ứng dụng: hãy kiểm tra
+Thư mục có thể dùng chung với ứng dụng khác
+Có chứa tài liệu: kiểm tra trước khi chọn
+{a} đang mở. Hãy thoát rồi thử lại.
+Không thể gỡ ứng dụng nên không thay đổi gì khác. Hãy kiểm tra Quyền truy cập toàn bộ ổ đĩa.
+Đã chuyển vào Thùng rác: {n} mục.
+Đã xóa vĩnh viễn: {n} mục.
+Chưa gỡ:
+Đã chuyển {a} vào Thùng rác
+Để xóa vĩnh viễn, hãy dọn sạch Thùng rác.
+OK
+Không hiển thị lại thông báo này
+Lịch sử chưa có gì.
+vĩnh viễn
+Giao diện
+Chủ đề
+Theo hệ thống
+Sáng
+Tối
+Gỡ cài đặt ứng dụng
+Xóa vĩnh viễn, không qua Thùng rác
+Áp dụng cả cho bộ nhớ đệm và dữ liệu. Những gì xóa theo cách này không thể khôi phục.
+Nhắc tôi dọn sạch Thùng rác
+Quyền
+Thông tin
+Thông tin ứng dụng
+Kiểm tra bản cập nhật
+Đã đăng ký bản quyền.
+@id
+Ringkasan
+Riwayat
+Pengaturan
+Cari
+{n} app ditemukan. Pilih satu di sebelah kiri.
+Akses Disk Penuh aktif
+Akses Disk Penuh diperlukan untuk menemukan semua file.
+Berikan Akses Disk Penuh
+Jika AllUninstaller tidak ada dalam daftar, tekan + atau seret ikon yang ditampilkan di Finder, lalu buka kembali app.
+Segarkan daftar
+Memeriksa…
+Diperiksa pukul {t}: {n} app
+App
+Versi {v}
+Mencari file…
+Bersihkan Cache
+Hapus Data
+Copot Pemasangan
+Yakin ingin membersihkan cache app ini?
+Yakin ingin menghapus data app ini? Anda akan kehilangan pengaturan, info masuk, dan semua yang tersimpan di dalamnya.
+Yakin ingin menghapus app ini, datanya, dan semua file terkait?
+Batal
+Ya
+{n} item, {s}.
+Item akan dipindahkan ke Tong Sampah.
+Item akan dihapus permanen dan tidak dapat dipulihkan.
+Aplikasi
+Cache
+Data
+Komponen
+App
+Berisi pengenal app
+Menjalankan program di dalam app
+Nama sama dengan app: periksa
+Folder yang mungkin dipakai bersama app lain
+Berisi dokumen: periksa sebelum memilih
+{a} sedang terbuka. Keluar lalu coba lagi.
+App tidak dapat dihapus, jadi tidak ada hal lain yang diubah. Periksa Akses Disk Penuh.
+Dipindahkan ke Tong Sampah: {n} item.
+Dihapus permanen: {n} item.
+Tidak terhapus:
+{a} dipindahkan ke Tong Sampah
+Untuk menghapusnya permanen, kosongkan Tong Sampah.
+OKE
+Jangan tampilkan pesan ini lagi
+Belum ada riwayat.
+permanen
+Tampilan
+Tema
+Ikuti sistem
+Terang
+Gelap
+Pencopotan
+Hapus permanen, tanpa Tong Sampah
+Berlaku juga untuk cache dan data. Yang dihapus dengan cara ini tidak dapat dipulihkan.
+Ingatkan saya mengosongkan Tong Sampah
+Izin
+Info
+Info app
+Periksa pembaruan
+Hak cipta dilindungi.
+@ms
+Gambaran keseluruhan
+Sejarah
+Seting
+Cari
+{n} app ditemui. Pilih satu di sebelah kiri.
+Akses Cakera Penuh dihidupkan
+Akses Cakera Penuh diperlukan untuk mencari semua fail.
+Berikan Akses Cakera Penuh
+Jika AllUninstaller tiada dalam senarai, tekan + atau seret ikon yang dipaparkan dalam Finder, kemudian buka semula app.
+Segar semula senarai
+Memeriksa…
+Diperiksa pada {t}: {n} app
+App
+Versi {v}
+Mencari fail…
+Kosongkan Cache
+Padam Data
+Nyahpasang
+Anda pasti mahu mengosongkan cache app ini?
+Anda pasti mahu memadam data app ini? Anda akan kehilangan seting, log masuk dan semua yang disimpan di dalamnya.
+Anda pasti mahu membuang app ini, datanya dan semua fail berkaitan?
+Batal
+Ya
+{n} item, {s}.
+Item akan dialihkan ke Sampah.
+Item akan dipadam secara kekal dan tidak boleh dipulihkan.
+Aplikasi
+Cache
+Data
+Komponen
+App
+Mengandungi pengecam app
+Melancarkan program di dalam app
+Nama sama dengan app: sila semak
+Folder yang mungkin dikongsi dengan app lain
+Mengandungi dokumen: semak sebelum memilih
+{a} sedang dibuka. Keluar dan cuba lagi.
+App tidak dapat dibuang, jadi tiada perkara lain diubah. Semak Akses Cakera Penuh.
+Dialihkan ke Sampah: {n} item.
+Dipadam secara kekal: {n} item.
+Tidak dibuang:
+{a} telah dialihkan ke Sampah
+Untuk memadamnya secara kekal, kosongkan Sampah.
+OK
+Jangan paparkan mesej ini lagi
+Belum ada apa-apa dalam sejarah.
+kekal
+Penampilan
+Tema
+Ikut sistem
+Cerah
+Gelap
+Penyahpasangan
+Padam secara kekal, tanpa Sampah
+Turut digunakan pada cache dan data. Apa yang dipadam begini tidak boleh dipulihkan.
+Ingatkan saya untuk mengosongkan Sampah
+Keizinan
+Maklumat
+Maklumat app
+Semak kemas kini
+Hak cipta terpelihara.
+@ja
+概要
+履歴
+設定
+検索
+{n}個のアプリが見つかりました。左から選んでください。
+フルディスクアクセスは有効です
+すべてのファイルを見つけるにはフルディスクアクセスが必要です。
+フルディスクアクセスを許可
+一覧にAllUninstallerがない場合は、+を押すかFinderに表示されたアイコンをドラッグしてから、アプリを開き直してください。
+一覧を更新
+確認中…
+{t}に確認：{n}個のアプリ
+アプリ
+バージョン{v}
+ファイルを検索中…
+キャッシュを消去
+データを削除
+アンインストール
+このアプリのキャッシュを消去してもよろしいですか？
+このアプリのデータを削除してもよろしいですか？設定、ログイン情報、保存した内容がすべて失われます。
+このアプリとそのデータ、関連ファイルをすべて削除してもよろしいですか？
+キャンセル
+はい
+{n}項目、{s}。
+ゴミ箱に移動します。
+完全に削除され、復元できません。
+アプリケーション
+キャッシュ
+データ
+コンポーネント
+アプリ本体
+アプリの識別子を含んでいます
+アプリ内のプログラムを起動します
+アプリと同じ名前です。確認してください
+ほかのアプリと共有している可能性があるフォルダ
+書類が含まれています。選択前に確認してください
+{a}が開いています。終了してからやり直してください。
+アプリを削除できなかったため、ほかは変更していません。フルディスクアクセスを確認してください。
+ゴミ箱に移動：{n}項目。
+完全に削除：{n}項目。
+削除できなかった項目：
+{a}をゴミ箱に移動しました
+完全に削除するには、ゴミ箱を空にしてください。
+OK
+このメッセージを今後表示しない
+履歴はまだありません。
+完全削除
+外観
+テーマ
+システムに合わせる
+ライト
+ダーク
+アンインストールの設定
+ゴミ箱を使わず完全に削除
+キャッシュとデータにも適用されます。この方法で削除したものは復元できません。
+ゴミ箱を空にするよう通知
+アクセス権
+情報
+アプリ情報
+アップデートを確認
+無断複写・転載を禁じます。
+@ko
+개요
+기록
+설정
+검색
+앱 {n}개를 찾았습니다. 왼쪽에서 선택하세요.
+전체 디스크 접근 권한이 켜져 있습니다
+모든 파일을 찾으려면 전체 디스크 접근 권한이 필요합니다.
+전체 디스크 접근 권한 허용
+목록에 AllUninstaller가 없으면 +를 누르거나 Finder에 표시된 아이콘을 끌어다 놓은 다음 앱을 다시 여세요.
+목록 새로 고침
+확인 중…
+{t}에 확인: 앱 {n}개
+앱
+버전 {v}
+파일을 검색하는 중…
+캐시 지우기
+데이터 삭제
+제거
+이 앱의 캐시를 지우겠습니까?
+이 앱의 데이터를 삭제하겠습니까? 설정, 로그인 정보 및 저장된 모든 내용이 사라집니다.
+이 앱과 데이터, 관련 파일을 모두 삭제하겠습니까?
+취소
+예
+{n}개 항목, {s}.
+휴지통으로 이동합니다.
+영구적으로 삭제되며 복구할 수 없습니다.
+응용 프로그램
+캐시
+데이터
+구성 요소
+앱
+앱 식별자를 포함함
+앱 내부의 프로그램을 실행함
+앱과 이름이 같음: 확인 필요
+다른 앱과 공유할 수 있는 폴더
+문서가 있음: 선택하기 전에 확인
+{a}이(가) 열려 있습니다. 종료한 후 다시 시도하세요.
+앱을 삭제할 수 없어 다른 항목은 변경하지 않았습니다. 전체 디스크 접근 권한을 확인하세요.
+휴지통으로 이동: {n}개 항목.
+영구 삭제: {n}개 항목.
+삭제하지 못한 항목:
+{a}을(를) 휴지통으로 옮겼습니다
+영구적으로 삭제하려면 휴지통을 비우세요.
+확인
+이 메시지 다시 보지 않기
+아직 기록이 없습니다.
+영구
+모양
+테마
+시스템 설정 따르기
+라이트
+다크
+제거 설정
+휴지통을 거치지 않고 영구 삭제
+캐시와 데이터에도 적용됩니다. 이렇게 삭제한 항목은 복구할 수 없습니다.
+휴지통 비우기 알림
+권한
+정보
+앱 정보
+업데이트 확인
+모든 권리 보유.
+@zh-Hans
+概览
+历史记录
+设置
+搜索
+找到 {n} 个 App。请在左侧选择一个。
+完全磁盘访问权限已开启
+需要完全磁盘访问权限才能找到所有文件。
+授予完全磁盘访问权限
+如果列表中没有 AllUninstaller，请点按 + 或拖入“访达”中显示的图标，然后重新打开 App。
+刷新列表
+正在检查…
+{t} 已检查：{n} 个 App
+App
+版本 {v}
+正在查找文件…
+清除缓存
+删除数据
+卸载
+确定要清除此 App 的缓存吗？
+确定要删除此 App 的数据吗？设置、登录信息和其中保存的所有内容都将丢失。
+确定要移除此 App、其数据以及所有相关文件吗？
+取消
+是
+{n} 项，{s}。
+这些项目将移到废纸篓。
+这些项目将被永久删除，无法恢复。
+应用程序
+缓存
+数据
+组件
+App 本体
+包含 App 的标识符
+启动 App 内部的程序
+与 App 同名：请检查
+可能与其他 App 共享的文件夹
+含有文稿：选择前请检查
+{a} 正在运行。请退出后重试。
+无法移除此 App，因此未改动其他内容。请检查完全磁盘访问权限。
+已移到废纸篓：{n} 项。
+已永久删除：{n} 项。
+未移除：
+{a} 已移到废纸篓
+若要永久删除，请清倒废纸篓。
+好
+不再显示此信息
+还没有历史记录。
+永久
+外观
+主题
+跟随系统
+浅色
+深色
+卸载选项
+永久删除，不经过废纸篓
+同样适用于缓存和数据。以此方式删除的内容无法恢复。
+提醒我清倒废纸篓
+权限
+信息
+App 信息
+检查更新
+保留所有权利。
+@zh-Hant-TW
+總覽
+歷史記錄
+設定
+搜尋
+找到 {n} 個 App。請從左側選擇一個。
+完全磁碟取用權已開啟
+需要完全磁碟取用權才能找到所有檔案。
+授予完全磁碟取用權
+如果清單中沒有 AllUninstaller，請按 + 或拖入 Finder 中顯示的圖像，然後重新打開 App。
+重新整理清單
+正在檢查…
+{t} 已檢查：{n} 個 App
+App
+版本 {v}
+正在尋找檔案…
+清除快取
+刪除資料
+解除安裝
+確定要清除此 App 的快取嗎？
+確定要刪除此 App 的資料嗎？設定、登入資訊和其中儲存的所有內容都會遺失。
+確定要移除此 App、其資料和所有相關檔案嗎？
+取消
+是
+{n} 個項目，{s}。
+這些項目將移到垃圾桶。
+這些項目將永久刪除，無法復原。
+應用程式
+快取
+資料
+元件
+App 本體
+包含 App 的識別碼
+啟動 App 內部的程式
+與 App 同名：請檢查
+可能與其他 App 共用的檔案夾
+內含文件：選取前請檢查
+{a} 正在執行。請結束後再試一次。
+無法移除此 App，因此未更動其他內容。請檢查完全磁碟取用權。
+已移到垃圾桶：{n} 個項目。
+已永久刪除：{n} 個項目。
+未移除：
+{a} 已移到垃圾桶
+若要永久刪除，請清空垃圾桶。
+好
+不要再顯示此訊息
+尚無歷史記錄。
+永久
+外觀
+主題
+跟隨系統
+淺色
+深色
+解除安裝選項
+永久刪除，不經過垃圾桶
+同樣適用於快取和資料。以此方式刪除的內容無法復原。
+提醒我清空垃圾桶
+權限
+資訊
+App 資訊
+檢查更新項目
+版權所有。
+@zh-Hant-HK
+概覽
+歷史記錄
+設定
+搜尋
+找到 {n} 個 App。請在左邊選擇一個。
+完整磁碟取用權限已開啟
+需要完整磁碟取用權限才能找到所有檔案。
+授予完整磁碟取用權限
+如清單中沒有 AllUninstaller，請按 + 或拖入 Finder 中顯示的圖像，然後重新開啟 App。
+重新整理清單
+正在檢查…
+{t} 已檢查：{n} 個 App
+App
+版本 {v}
+正在尋找檔案…
+清除快取
+刪除資料
+解除安裝
+確定要清除此 App 的快取嗎？
+確定要刪除此 App 的資料嗎？設定、登入資料和當中儲存的所有內容都會遺失。
+確定要移除此 App、其資料和所有相關檔案嗎？
+取消
+是
+{n} 個項目，{s}。
+這些項目將移到垃圾桶。
+這些項目將永久刪除，無法復原。
+應用程式
+快取
+資料
+元件
+App 本身
+包含 App 的識別碼
+啟動 App 內的程式
+與 App 同名：請檢查
+可能與其他 App 共用的資料夾
+內有文件：選取前請檢查
+{a} 正在執行。請結束後再試。
+無法移除此 App，因此沒有更改其他內容。請檢查完整磁碟取用權限。
+已移到垃圾桶：{n} 個項目。
+已永久刪除：{n} 個項目。
+未移除：
+{a} 已移到垃圾桶
+如要永久刪除，請清空垃圾桶。
+好
+不要再顯示此訊息
+暫時沒有歷史記錄。
+永久
+外觀
+主題
+跟隨系統
+淺色
+深色
+解除安裝選項
+永久刪除，不經垃圾桶
+同樣適用於快取和資料。以此方式刪除的內容無法復原。
+提醒我清空垃圾桶
+權限
+資訊
+App 資訊
+檢查更新項目
+版權所有。
