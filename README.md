@@ -56,6 +56,6 @@ The installer is created in the `dist` folder.
 
 Always check the file list before confirming. Permanently deleted files cannot be recovered. This software is provided "as is", without warranty of any kind.
 
-## Author
+## Author & License
 
-© Builder29. All rights reserved.
+Created by Builder29. Released under the [MIT License](LICENSE): you may use and modify it, as long as the copyright notice is kept.
