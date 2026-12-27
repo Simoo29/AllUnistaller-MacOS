@@ -40,6 +40,17 @@ The result must be:
 ```
 44f34743db97800f35dfafe76766cabd753017f2f6ac6d6606e27932a6178ec9
 ```
+## Build from source
+
+Requires the Xcode Command Line Tools (`xcode-select --install`).
+
+```bash
+git clone https://github.com/Simoo29/AllUnistaller-MacOS.git
+cd AllUnistaller-MacOS
+bash build-pkg.sh
+```
+
+The installer is created in the `dist` folder.
 
 ## Disclaimer
 
